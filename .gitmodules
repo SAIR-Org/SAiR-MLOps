@@ -4,3 +4,6 @@
 [submodule "SAiRCAMP"]
 	path = SAiRCAMP
 	url = git@github.com:SAIR-Org/SAiRCAMP_1.git
+[submodule "SAIRcamp1_studants_projects/GridCast"]
+	path = SAIRcamp1_studants_projects/GridCast
+	url = https://github.com/abdelhadi-osama/GridCast.git
